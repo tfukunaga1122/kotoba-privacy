@@ -8,3 +8,9 @@ p.sub { color: var(--sub); margin: 0 0 24px; }
 a { color: var(--link); }
 li { margin: 4px 0; }
 footer { margin-top: 48px; color: var(--sub); font-size: .9rem; }
+dt { font-weight: bold; margin-top: 16px; }
+dd { margin: 4px 0 0 0; }
+table.facts { width: 100%; border-collapse: collapse; }
+table.facts th, table.facts td { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+table.facts th { width: 11em; white-space: nowrap; font-weight: bold; }
+@media (max-width: 520px) { table.facts th { width: auto; white-space: normal; } }
